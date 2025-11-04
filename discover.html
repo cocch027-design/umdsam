@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Discover UMD</title>
+    <link rel="stylesheet" href="CSS/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="sparkles" id="sparkles"></div>
+    
+    <!-- Navigation Menu -->
+    <nav class="pixel-nav">
+        <a href="index.html">Home</a>
+        <a href="hobbies.html">Hobbies</a>
+        <a href="discover.html" class="pulse">Discover UMD</a>
+        <a href="resume.html">Resume</a>
+        <a href="career.html">Career</a>
+        <a href="game.html">Game</a>
+    </nav>
+
+    <div class="pixel-container full-width">
+        <div class="pixel-border">
+            <h1>Discover UMD</h1>
+            
+            <div class="content-section">
+                <h2 class="section-heading">Why did I Choose UMD?</h2>
+                <p>I chose UMD because of the AACSB accreditation that the Labovitz School of Business and Economics has. Besides that, I was very interested in the extracurriculars that are available on campus, and I have a fond affection for the city of Duluth. Getting to explore the city through opportunities on campus was a big draw that pulled me into this school.</p>
+                
+                <h2 class="section-heading">Why do I Love Duluth?</h2>
+                <p>I love Duluth because of all the opportunities that are in the city. I've volunteered at seasonal events like the Haunted Ship and the Haunted Shack, as well as other events like the Polar Plunge and Taste at Fitgers. I also love going to concerts at Bayfront and going salmon fishing in the summer. There's a large majority of my friends who live in Duluth all year long, and they do a big part in keeping me in the city.</p>
+                
+                <h2 class="section-heading">Watch this Video to Learn More About UMD!</h2>
+                <p>Made alongside fellow UMD classmates Allan Eberhart, Drew Hallson, Liam McKim, and Logan McCullough.</p>
+                
+                <div class="video-container">
+                    <video controls class="umd-video">
+                        <source src="media/invideo-ai-1080 Why UMD_ 35s Campus Tour by Lake Superio 2025-10-16.mp4" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="pixel-border">
+        <p>&copy; 2025 Your Name. All rights reserved.</p>
+    </footer>
+
+    <script>
+        // Sparkle effect
+        const sparklesContainer = document.getElementById('sparkles');
+        
+        function createSparkle() {
+            const sparkle = document.createElement('div');
+            sparkle.className = 'sparkle';
+            sparkle.style.left = Math.random() * 100 + '%';
+            sparkle.style.animationDelay = Math.random() * 2 + 's';
+            sparklesContainer.appendChild(sparkle);
+            
+            setTimeout(() => {
+                sparkle.remove();
+            }, 1500);
+        }
+
+        setInterval(createSparkle, 100);
+
+        // Animate progress bar
+        document.addEventListener('DOMContentLoaded', () => {
+            const healthBar = document.querySelector('.progress-bar-fill');
+            healthBar.style.width = '0';
+            setTimeout(() => {
+                healthBar.style.width = '100%';
+            }, 500);
+        });
+    </script>
+</body>
+</html>
